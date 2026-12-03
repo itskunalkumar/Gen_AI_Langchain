@@ -108,15 +108,9 @@ For notebooks, run `jupyter notebook` and open any `.ipynb` file.
 
 ## 🙋 About Me
 
-Hi, I'm **Kunal Kumar**, a Mechanical Engineering graduate (B.E., Bihar Engineering University) who enjoys turning data into useful answers. I've interned in data analytics at **Amdox Technologies** and the **Edunet Foundation**, and I was a **Smart India Hackathon 2023 finalist**.
+Hi, I'm **Kunal Kumar**, a Mechanical Engineering graduate (B.E., Bihar Engineering University).
 
-This repository is my hands-on journey through Generative AI with LangChain, with one concept per module, building up to RAG, tool calling and agents.
-
-- 🐍 **Python:** Pandas, NumPy, Scikit-learn, XGBoost
-- 📊 **Analytics:** SQL, Power BI, DAX
-- 🗄️ **Databases:** MySQL, PostgreSQL, MS SQL Server
-- 🎓 **Certification:** Google Cloud Data Analytics
-- 🎯 **Open to:** data analytics and mechanical / BIM engineering roles
+⚙️ **From Mechanical to AI**, turning ideas into action.
 
 ---
 
