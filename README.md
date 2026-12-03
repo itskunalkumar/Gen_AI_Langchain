@@ -108,7 +108,7 @@ For notebooks, run `jupyter notebook` and open any `.ipynb` file.
 
 ## 🙋 About Me
 
-Hi, I'm **Kunal Kumar**, a Mechanical Engineering graduate (B.E., Bihar Engineering University).
+Hi, I'm **Kunal Kumar**, a Mechanical Engineering graduate (B.Tech., Bihar Engineering University).
 
 ⚙️ **From Mechanical to AI**, turning ideas into action.
 
